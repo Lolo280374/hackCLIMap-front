@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hackCLIMap</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.png">
+</head>
+<body>
+<p align=center><br>
+<a href="https://github.com/Lolo280374/hackCLIMap/"><img src="https://hackatime-badge.hackclub.com/U09CBF0DS4F/hackCLIMap"></a>
+<a href="http://makeapullrequest.com"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg"></a>
+<a href="#npm-linux-macos-windows"><img src="https://img.shields.io/badge/os-linux-brightgreen"></a>
+<a href="#npm-linux-macos-windows"><img src="https://img.shields.io/badge/os-mac-brightgreen"></a>
+<a href="#npm-linux-macos-windows"><img src="https://img.shields.io/badge/os-windows-brightgreen"></a>
+<br></p>
+<p align="center"><br><a href="https://www.npmjs.com/package/hackCLIMap" title="npm downloads stats"><img src="https://img.shields.io/npm/dt/hackCLIMap" alt="npm downloads 
+stats"></a>
+<a href="https://www.npmjs.com/package/hackCLIMap" title="npm version"><img src="https://img.shields.io/npm/v/hackCLIMap" alt="npm version"></a></p>
+<header>
+  <h1>hackCLIMap</h1>
+  <p>track your Hack Club mail, all while avoiding the web clutter and lags!!</p>
+</header>
+<main>
+  <p align="center"><a href="https://github.com/Lolo280374/hackCLIMap">check out the GitHub</a> - <a href="https://www.npmjs.com/package/hackCLIMap">check out on npm (package manager)</a></p>
+  <section class="showcase">
+    <h2>showcases</h2>
+    <img width="1212" height="479" alt="image" src="WindowsTerminal_nAgMKZNRuT.png" />
+    <img width="960" height="540" alt="ahrjzqfhsdfq" src="ahrjzqfhsdfq.png" />
+  </section>
+  <section>
+    <h2>compatibility</h2>
+    <p>this project works and can be installed on any device running nodeJS, that being mostly Linux, Windows, and macOS, but it can be installed on Android with terminal emulators for example!</p>
+    <p>compatibility with devices running anything else than macOS, Linux, or Windows has been untested and is gonna be random.</p>
+  </section>
+    <section>
+    <h2>features</h2>
+    <p>this project allows you to do exactly the same stuff you would do on the Hack Club mail portal (mail.hackclub.com), but via your terminal! you can:</p>
+    <ul>
+      <li>list your packages, letters, </li>
+      <li>check a certain letter's information (or package), </li>
+      <li>view the global earth map of letters (without lag compared to the web version!!), </li>
+      <li>and you can also view your legacy shipments if you have any associated to your account, but I'm not sure anyone even has any of these.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>api endpoints</h2>
+    <p>to use this project, you must first get an API key for hack club mail over <a href="https://mail.hackclub.com/my/api_keys">here</a>. once you'll first initiate the project, it'll ask you for your API key, and store it in your home directory under the file '.hackCLIMap-apikey.json'. you can edit or reset your API key there!</p>
+    <p>the hack club mail API is not very well documented, and since it's not very clear on how to use it i'll put the list of endpoints used here, so you may understand better! here's a list of known routes:</p>
+    <ul>
+      <li>/api/public/v1/me</li>
+      <li>/api/public/v1/mail (the important one)</li>
+      <li>/api/public/v1/letters</li>
+      <li>/api/public/v1/letters/:id</li>
+      <li>/api/public/v1/packages</li>
+      <li>/api/public/v1/packages/:id</li>
+      <li>/api/public/v1/lsv</li>
+      <li>/api/public/v1/lsv/:type/:id</li>
+    </ul>
+  </section>
+  <section>
+    <h2>quick installation with npm</h2>
+    <pre>
+      npm install -g hackclimap
+      hackclimap
+      > should start
+    </pre>
+    you're good to go!
+    <h2>manual installation from source</h2>
+    <pre>
+      git clone https://github.com/Lolo280374/hackCLIMap.git
+      cd hackCLIMap
+      npm install
+      npm link
+      hackclimap
+      > should start
+    </pre>
+    you're good to go! you can now get editing, or anything else you wanted to do from source!
+  </section>
+  <section>
+    <h2>reporting issues</h2>
+    <p>this is a community project, and your help is very much appreciated! if you notice anything wrong durign your usage of this project, please report it on the <a href="https://github.com/Lolo280374/hackCLIMap/issues">GitHub issues tracker</a>!</p>
+  </section>
+  <section>
+    <h2>privacy statement</h2>
+    <p>this tool dosen't contain any analytics, or software that does connection to third party or online services, excluding the hack club mail API. you can check the source code if you have any doubts, but no analytics are being obtained thru this software!</p>
+  </section>
+  <section>
+    <h2>license</h2>
+    <p>this project is licensed under the MIT license. you can check it <a href="https://github.com/Lolo280374/hackCLIMap/blob/master/LICENSE/">here.</a></p>
+    <p>if you have any questions about this project, please reach me <a href="mailto:lolodotzip@proton.me">at lolodotzip@proton.me</a></p>
+  </section>
+</main>
+</body>
+</html>
